@@ -51,7 +51,7 @@
     "nunjucks": "3.2.4"
   },
   "devDependencies": {
-    "@opencode/plugin": "2.4.3",
-    "@types/nunjucks": "3.2.6"
+    "@opencode/plugin": "2.5.1",
+    "@types/nunjucks": "3.2.7"
   }
 }
